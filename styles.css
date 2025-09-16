@@ -1,0 +1,48 @@
+body {
+      font-family: Poppins, sans-serif;
+      padding: 20px;
+      background-color: #8486f3;
+      color: white;
+      text-shadow: 4px 3px 3px black;
+      }
+
+    input {
+      padding: 10px;
+      font-size: 16px;
+      border: dotted black;
+
+    }
+    button {
+      padding: 6px 12px;
+      margin-left: 5px;
+      font-size: 16px;
+      background-color: rgb(163, 0, 27);
+      color:  white;
+      border-radius: 10px;
+      margin: 10px 0;
+      align-items: center;
+        cursor: pointer;
+    }
+    ul {
+      margin-top: 20px;
+        border: solid black 5px;
+        width: 200px;
+        background-color: rgb(126, 0, 21);
+        color:antiquewhite;
+        list-style: square inside;
+        border-radius: 10px;
+        padding: 10px;
+        margin: 10px;
+        font-size: 18px;
+        font-family: "outfit", sans-serif;
+    }
+
+    ul li {
+  background: rgb(238, 240, 213);
+  color: darkred;
+  padding: 10px;
+  margin-left: 20px;
+  text-shadow: none;
+  font-weight: bold;
+  font-family: poppins, sans-serif; 
+    }
